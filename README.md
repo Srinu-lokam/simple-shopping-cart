@@ -118,6 +118,12 @@ Expected output → JSON array of products ✅
 
 ---
 
+##  Screenshots
+![Homepage screenshot](<./frontend/images/home.png>)
+![Cartmodal screenshot](<./frontend/images/cart.png>)
+
+---
+
 ## 💡 Notes
 
 - Ensure all product images exist in the backend `/images` folder.  
